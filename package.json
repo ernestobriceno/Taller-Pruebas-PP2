@@ -1,0 +1,24 @@
+{
+  "name": "taller-pruebas-pp2",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/allenperdomo07/Taller-Pruebas-PP2.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/allenperdomo07/Taller-Pruebas-PP2/issues"
+  },
+  "homepage": "https://github.com/allenperdomo07/Taller-Pruebas-PP2#readme",
+  "devDependencies": {
+    "@playwright/test": "^1.56.1"
+  }
+}
